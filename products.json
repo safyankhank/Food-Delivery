@@ -1,0 +1,61 @@
+ [
+  {
+    "id": 1,
+    "name": "Double Beef Burger",
+    "image": "images/burger.png",
+    "price": "$9.67"
+    
+  },
+  {
+    "id": 2,
+    "name": "Veggie Pizza",
+    "image": "images/pizza.png",
+    "price": "$10.99"
+   
+  },
+  {
+    "id": 3,
+   "name": "Fried Chicken",
+    "image": "images/fried-chicken.png",
+    "price": "$13.45"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Roll",
+    "image": "images/chicken-roll.png",
+    "price": "$7.50"
+  },
+
+  {
+    "id": 5,
+   "name": "Sub Sandwich",
+    "image": "images/sandwich.png",
+   "price": "$6.99"
+  },
+  {
+   "id": 6,
+    "name": "Chicken Lasagna",
+    "image": "images/lasagna.png",
+    "price": "$16.45"
+  },
+  {
+    "id": 7,
+    "name": "Itallian Spaghetti",
+    "image": "images/spaghetti.png",
+    "price": "$7.65"
+  },
+  {
+    "id": 8,
+    "name": "Spring Roll",
+    "image": "images/spring-roll.png",
+   "price": "$12.34"
+  },
+  {
+    "id": 9,
+    "name": "Freeze" ,
+    "image": "images/pngtree-classic-american-fries-image-gourmet-truffle-icon-bacon-cheese-illustration-ranch-png-image_13052257.png",
+    "price": "$4.34"
+  }
+
+]
+

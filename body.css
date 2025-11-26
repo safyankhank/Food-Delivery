@@ -1,0 +1,90 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+    /* border: solid 0.1rem red; */
+}
+
+:root {
+    --pure-white: #fff;
+    --gold-yellow: #F2BD12;
+    --light-yellow: #FCF1CC;
+    --dark: #212121;
+    --eye-bal: #FFFDF7;
+}
+
+
+
+body {
+    background-color: var(--eye-bal);
+}
+
+
+
+
+.flex {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.between {
+    justify-content: space-between;
+}
+
+.gap-3 {
+    gap: 3rem;
+}
+.gap-2{
+    gap: 2rem;
+}
+
+a {
+    text-decoration: none;
+    text-align: center;
+    color: var(--dark);
+}
+
+li {
+    list-style: none;
+}
+.wrapper{
+    max-width: 1250px;
+  
+    margin: auto;
+    padding-inline: 1.5rem;
+      
+       border-radius: 15px;   
+}
+
+img{
+    margin: auto;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.p-top{
+    padding-top: 10rem;
+}
+.mt-4{
+    margin-top: 4rem;
+}
+.mt-half{
+    margin-top: 0.5rem;
+}
+.m-auto{
+    margin: auto;
+}
+.mt-one-half{
+    margin-top: 1.5rem;
+}
+
+
+
